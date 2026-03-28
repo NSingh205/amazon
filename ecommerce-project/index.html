@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - E-Commerce Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #facc15;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #facc15;
+    }
+
+    .auth-link {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 8px 14px;
+      border-radius: 8px;
+    }
+
+    .auth-link.signup {
+      background: #facc15;
+      color: #111827;
+      border-color: #facc15;
+      font-weight: bold;
+    }
+
+    .auth-link.signup:hover {
+      background: #eab308;
+      color: #111827;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #1f2937, #374151);
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #facc15;
+      color: #111827;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #eab308;
+    }
+
+    .section {
+      padding: 60px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #111827;
+    }
+
+    .categories,
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    .price {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #16a34a;
+      margin: 10px 0;
+    }
+
+    .card button {
+      background: #111827;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background: #374151;
+    }
+
+    .banner {
+      background: #facc15;
+      color: #111827;
+      text-align: center;
+      padding: 50px 20px;
+      margin: 40px 0;
+    }
+
+    .banner h2 {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .section {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ShopEase</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+      <a href="login.html" class="auth-link">Login</a>
+      <a href="signup.html" class="auth-link signup">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Discover Your Next Favorite Product</h1>
+    <p>Shop the latest fashion, electronics, and lifestyle essentials at unbeatable prices. Simple, modern, and made for your customers.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <section class="section" id="categories">
+    <h2>Shop by Category</h2>
+    <div class="categories">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80" alt="Fashion">
+        <h3>Fashion</h3>
+        <p>Trending outfits and timeless styles.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80" alt="Electronics">
+        <h3>Electronics</h3>
+        <p>Smart devices and daily tech essentials.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80" alt="Home Decor">
+        <h3>Home Decor</h3>
+        <p>Upgrade your living space beautifully.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="banner">
+    <h2>Special Offer: Up to 50% Off</h2>
+    <p>Limited time deal on selected products. Grab yours before it’s gone.</p>
+  </div>
+
+  <section class="section" id="products">
+    <h2>Featured Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Sneakers">
+        <h3>Running Sneakers</h3>
+        <p>Comfortable and stylish for everyday wear.</p>
+        <div class="price">$59.99</div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Headphones">
+        <h3>Wireless Headphones</h3>
+        <p>Immersive sound with all-day battery life.</p>
+        <div class="price">$89.99</div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=80" alt="Chair">
+        <h3>Modern Chair</h3>
+        <p>Elegant and comfortable for your home office.</p>
+        <div class="price">$129.99</div>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=80" alt="Jacket">
+        <h3>Casual Jacket</h3>
+        <p>A premium look with a comfortable fit.</p>
+        <div class="price">$74.99</div>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2026 ShopEase. All rights reserved.</p>
+  </footer>
+</body>
+</html>
